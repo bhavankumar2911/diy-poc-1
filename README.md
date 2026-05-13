@@ -1,0 +1,3 @@
+- For this POC only images for **Ewer** are generated with only 2 design patterns, to check the reliability.
+- The `/inputs` folder has the reference images used for generation and the **patches** used.
+- The generated images are under `/outputs`.
